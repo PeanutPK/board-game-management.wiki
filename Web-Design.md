@@ -1,1 +1,1 @@
-No design yet. The design wireframes will be created while developing the project code.
+[Wireframes Figma](https://www.figma.com/design/dUDdyBtdSA2o6TQdMndPl8/BoardGameManagement?node-id=0-1&p=f&t=Pa4uW6ZEJqdVDgtM-0)
